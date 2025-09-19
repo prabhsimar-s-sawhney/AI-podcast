@@ -14,6 +14,9 @@ echo "🔁 Rebuilding containers for local development..."
 docker compose build $NO_CACHE "${build_args[@]}"
 docker compose up -d
 
+echo "🏃 Running database migrations..."
+docker compose exec fastapi_backend alembic upgrade head
+
 echo "✅ Local deployment complete!"
 echo "→ React Frontend: http://localhost:8080"
 echo "→ FastAPI Backend: http://localhost:8000/docs"
