@@ -1,0 +1,8 @@
+# *.mp3
+.env
+/deploy.sh
+email-preview.html
+backend/remove_user.py
+backend/remove_user_postgres.py
+test_*
+.env.production

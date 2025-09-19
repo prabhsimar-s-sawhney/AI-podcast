@@ -1,0 +1,93 @@
+/* src/styles/App.css */
+
+/* App layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Logo */
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+/* Prompt input */
+.prompt-section {
+  width: 100%;
+}
+
+textarea {
+  width: 100%;
+  min-height: 100px;
+  font-size: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #bbb;
+  cursor: not-allowed;
+}
+
+/* Suggested prompts */
+.suggested {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.suggested button {
+  background-color: #e3e9f0;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* Audio player */
+audio {
+  margin-top: 2rem;
+  width: 100%;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  textarea {
+    font-size: 0.9rem;
+  }
+}
